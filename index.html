@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Men’s Parlour Booking</title>
+  <link rel="stylesheet" href="style.css" />
+  <meta name="theme-color" content="#1f6bff" />
+</head>
+<body>
+  <!-- Header / Navbar -->
+  <header class="navbar">
+    <a href="#" class="brand">Men’s Parlour</a>
+    <button class="hamburger" aria-label="Open menu" id="hamburger">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="drawer" id="drawer">
+      <a href="#home" class="nav-link">Home</a>
+      <a href="#services" class="nav-link">Services</a>
+      <a href="#booking" class="nav-link">Book</a>
+      <a href="#confirm" class="nav-link">Confirm</a>
+    </nav>
+
+    <div class="scrim" id="scrim"></div>
+  </header>
+
+  <!-- Hero -->
+  <section herf="#home" id="home" class="hero">
+    <div class="hero-content">
+      <h1>Look Sharp, Feel Confident ✂️</h1>
+      <p>Book your haircut, beard trim, facial — without waiting in line.</p>
+      <a href="#booking" class="btn primary">Book Now</a>
+
+      <!-- Floating Toggle Button -->
+<button id="chatToggle">💬</button>
+
+<!-- Chat Section -->
+<section id="chatSection">
+  <header class="chat-header">
+    <h2>AI Chat Assistant</h2>
+  </header>
+
+  <main class="chat-box" id="chatBox"></main>
+
+  <div class="chat-input">
+    <input type="text" id="userInput" placeholder="Type your message..." />
+    <button id="sendBtn">Send</button>
+  </div>
+</section>
+
+
+    </div>
+  </section>
+
+  <!-- Services -->
+  <section herf="#services" id="services" class="section">
+    <h2 class="section-title">Our Services</h2>
+    <div class="cards">
+      <article class="card">
+        <img src="Bubbles_Services_Banner_Haircut.jpg" alt="">
+        <h3>Haircut</h3>
+        <p>Classic to modern — tailored to you.</p>
+      </article>
+      <article class="card">
+        <img src="Beardo_Beard_Category_Website_Banner_970_x_300_06_1024x1024.webp" alt="">
+        <h3>Beard Trim</h3>
+        <p>Sharp lines, clean finish.</p>
+      </article>
+      <article class="card">
+        <img src="Denver-Collection-Page-Banner-06_aa4b8204-71a8-49b1-8449-9ab95b0d74fe.webp" alt="">
+        <h3>Facial</h3>
+        <p>Deep cleanse & glow up.</p>
+      </article>
+      <article class="card">
+        <img src="Denver-Collection-Page-Banner-06_aa4b8204-71a8-49b1-8449-9ab95b0d74fe.webp" alt="">
+        <h3>Hair Spa</h3>
+        <p>Relax, repair, and refresh.</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- Booking (Form + Date + Time) -->
+  <section herf="#booking" id="booking" class="section">
+    <h2 class="section-title">Book Your Slot</h2>
+
+    <div class="card">
+      <h4 class="muted">Your Details</h4>
+      <form class="form" id="detailsForm" novalidate>
+        <input type="text" id="name" placeholder="Full Name" required />
+        <input type="tel" id="phone" placeholder="Phone (e.g. 9876543210)" required />
+        <select id="service" required>
+          <option value="">Select Service</option>
+          <option>Haircut</option>
+          <option>Beard Trim</option>
+          <option>Facial</option>
+          <option>Hair Color</option>
+          <option>Hair Spa</option>
+        </select>
+      </form>
+    </div>
+
+    <div class="card">
+      <h4 class="muted">Select Date</h4>
+      <input type="date" id="date" class="date-input" min="" />
+      <p class="hint">We don’t allow past dates.</p>
+    </div>
+
+    <div class="card">
+      <h4 class="muted">Select Time Slot</h4>
+      <div id="timeSlots" class="time-slots"><!-- JS will render --></div>
+      <p class="hint">Tap a slot to select. You can change anytime.</p>
+    </div>
+
+    <button herf="#confirm" id="goConfirm" class="btn primary" disabled>Continue to Confirm</button>
+  </section>
+
+  <!-- Confirm -->
+  <section id="confirm" class="section">
+    <h2 class="section-title">Confirm & Share</h2>
+
+    <div class="card">
+      <h4 class="muted">Summary</h4>
+      <div class="summary">
+        <p><strong>Name:</strong> <span id="c-name">—</span></p>
+        <p><strong>Phone:</strong> <span id="c-phone">—</span></p>
+        <p><strong>Service:</strong> <span id="c-service">—</span></p>
+        <p><strong>Date:</strong> <span id="c-date">—</span></p>
+        <p><strong>Time Slot:</strong> <span id="c-time">—</span></p>
+      </div>
+
+      <div class="actions">
+        <a href="#booking" class="btn ghost">Edit Details</a>
+        <button id="resetBtn" class="btn ghost">Reset</button>
+      </div>
+    </div>
+
+    <div class="card">
+      <h4 class="muted">Send Confirmation</h4>
+      <div class="share-actions">
+        <button id="whatsappBtn" class="btn whatsapp">Send via WhatsApp</button>
+        <button id="gmailBtn" class="btn gmail">Send via Gmail</button>
+      </div>
+      <p class="hint small">
+        Tip: WhatsApp opens chat with parlour number. Gmail opens your email app with details prefilled.
+      </p>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <p>© 2025 Men’s Parlour • Built for speed & simplicity • Created By Mayank Dahare • No:- 989336xxxx</p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
